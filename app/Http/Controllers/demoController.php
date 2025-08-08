@@ -14,7 +14,9 @@ class demoController extends Controller
         // ]);
         $context = [
             'title' => 'Demo Page',
-            'description' => 'This is a demo page using Inertia.js and Laravel.'
+            'description' => 'This is a demo page using Inertia.js and Laravel.',
+            'currency' => 'USD',
+            'population' => 331002651,
         ];
         return Inertia::render('Demo', $context);
     }
