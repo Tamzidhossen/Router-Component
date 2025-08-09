@@ -3,6 +3,7 @@ const name = 'Demo Page';
 // const props = defineProps(['title', 'description', 'currency', 'population']);   //OR
 import { usePage } from '@inertiajs/vue3';
 import AlertMessage from '@/components/custom/AlertMessage.vue';
+import CardMessage from '@/components/custom/CardDemo.vue';
 const props = usePage().props;
 
 </script>
@@ -16,5 +17,7 @@ const props = usePage().props;
         <p>currency: {{ props.currency }}</p>
         <p><AlertMessage message="This is a message" type="success"/></p>
         <p><AlertMessage message="This is a message" type="error"/></p>
+
+        <p><CardMessage title="John Joe" location="Dhaka, Bangladesh" time="50" tourPlan="23"/></p>
     </div>
 </template>
